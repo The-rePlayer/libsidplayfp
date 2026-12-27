@@ -143,7 +143,7 @@ public:
 
     void buffers(SampleI16** buffers) const;
 
-    short* oplBuffer() const;
+    SampleI16* oplBuffer() const;
 
     int play(unsigned int cycles);
 

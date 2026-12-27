@@ -152,7 +152,7 @@ bool sidplayfp::installedOpl() const
     return sidplayer.installedOpl();
 }
 
-short* sidplayfp::oplBuffer() const
+SampleI16* sidplayfp::oplBuffer() const
 {
     return sidplayer.oplBuffer();
 }

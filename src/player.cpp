@@ -264,7 +264,7 @@ void Player::buffers(SampleI16** buffers) const
     }
 }
 
-short* Player::oplBuffer() const
+SampleI16* Player::oplBuffer() const
 {
     return m_oplemu.locked() ? m_oplemu.buffer() : nullptr;
 }

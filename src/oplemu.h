@@ -57,7 +57,7 @@ protected:
     event_clock_t m_accessClk = 0;
 
     /// The sample buffer
-    short *m_buffer = nullptr;
+    SampleI16 *m_buffer = nullptr;
 
     float m_clockRatio;
     float m_err = 0.f;
@@ -104,9 +104,9 @@ public:
         m_err = bytes - c;
         int n = static_cast<int>(bytes);
 
-        short *buf = m_buffer + m_bufferpos;
+        SampleI16*buf = m_buffer + m_bufferpos;
         for (int i=0; i<n; i++)
-            buf[i] = OPL_calc(m_opl);
+            buf[i].left = buf[i].right = OPL_calc(m_opl);
         m_bufferpos += n;
     }
 
@@ -156,7 +156,7 @@ public:
         // 20ms buffer
         const int buffersize = std::ceil(20.f * outputfreq / 1000.f);
         delete [] m_buffer;
-        m_buffer = new short[buffersize];
+        m_buffer = new SampleI16[buffersize];
         m_clockRatio = outputfreq / systemfreq;
     }
 
@@ -173,7 +173,7 @@ public:
     /**
      * Get the buffer.
      */
-    short *buffer() const { return m_buffer; }
+    SampleI16 *buffer() const { return m_buffer; }
 };
 
 }

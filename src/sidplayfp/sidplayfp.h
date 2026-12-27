@@ -251,7 +251,7 @@ public:
      * @return nullptr if no OPL chip is installed
      * @since 3.2
      */
-    short* oplBuffer() const;
+    SampleI16* oplBuffer() const;
 
     /**
      * Zero out X and Y registers before the init routine
