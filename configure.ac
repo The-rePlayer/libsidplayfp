@@ -1,5 +1,5 @@
 m4_define([lib_major], [3])
-m4_define([lib_minor], [2])
+m4_define([lib_minor], [3])
 m4_define([lib_level], [0])
 m4_define([lib_version], [lib_major.lib_minor.lib_level])
 
@@ -105,9 +105,9 @@ dnl libtool-style version-info number
 #
 # If any interfaces have been removed or changed since the last public release, then set age to 0.
 
-LIBSIDPLAYCUR=16
+LIBSIDPLAYCUR=17
 LIBSIDPLAYREV=0
-LIBSIDPLAYAGE=9
+LIBSIDPLAYAGE=10
 LIBSIDPLAYVERSION=$LIBSIDPLAYCUR:$LIBSIDPLAYREV:$LIBSIDPLAYAGE
 
 LIBSTILVIEWCUR=0
